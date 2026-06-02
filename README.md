@@ -1,3 +1,5 @@
 # Welcome to your Lovable project
 
-TODO: Document your project here
+Run commands 
+npm i
+node server.js
